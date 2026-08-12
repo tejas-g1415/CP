@@ -1,0 +1,31 @@
+Running command: ['F:\\VIT\\2nd Year\\DS\\CP\\backend.exe', 'HMAC-SHA256', 'wfevhiesbqvhqiuvbqs vhjqsbvhswbv dkvbwjdbvuhuiwehgbj', 'mykey']
+stdout: HMAC-SHA256: 31e1188554f0b71f83e7de1e7231ef25b04469a30dac63323cc112233ee9f416
+Time taken: 0.000000000 seconds
+Memory usage: 284 bytes
+
+stderr: 
+Running command: ['F:\\VIT\\2nd Year\\DS\\CP\\backend.exe', 'HMAC-SHA256', '-f', 'F:/VIT/2nd Year/DS/CP/test_file.txt', 'mykey']
+stdout: HMAC-SHA256: bb6b7182fa3e8b0b4b8ff97ccd0401dcc562bfb848539c80dcd1a7af0cb2af8a
+Time taken: 0.014000000 seconds
+Memory usage: 1059763 bytes
+
+stderr: 
+Running command: ['F:\\VIT\\2nd Year\\DS\\CP\\backend.exe', 'HMAC-BLAKE2b', '-f', 'F:/VIT/2nd Year/DS/CP/test_file.txt', 'mykey']
+stdout: HMAC-BLAKE2b: 3e68ad653058c4ca099c69949648f4a4c9a1e240e7bf9e4cf3a5920d7f07749881d371ed65e30d02dbeb167adbaea34443d067326a28a2568d0f2a1d5c2d28a4
+Time taken: 0.012000000 seconds
+Memory usage: 1059891 bytes
+
+stderr: 
+Running command: ['F:\\VIT\\2nd Year\\DS\\CP\\backend.exe', 'HMAC-SHA256', '-f', 'F:/VIT/2nd Year/DS/CP/Texh_file(2mb).txt', 'mykey']
+stdout: HMAC-SHA256: ca107fef74d5d97b9ee6d8c613e3f4f3b53597882180aa551f5a11277d74a4c5
+Time taken: 0.026000000 seconds
+Memory usage: 2119294 bytes
+
+stderr: 
+Running command: ['F:\\VIT\\2nd Year\\DS\\CP\\backend.exe', 'SHA-256', '-f', 'F:/VIT/2nd Year/DS/CP/Texh_file(2mb).txt']
+stdout: SHA-256: 053e646eae66633f5da62971e497e2bf3d4169a7704d0b9914182b64289e2c9e
+Time taken: 0.027000000 seconds
+Memory usage: 2119166 bytes
+
+stderr: 
+Running command: ['d:\\VIT,Pune\\SEM 3\\DSA\\CP\\backend.exe', 'HMAC-BLAKE2b', '-f', 'D:/VIT,Pune/SEM 3/DSA WordFiles/Chirag_Gandhi_AIDS B_33_B1_Ass3.docx', 'asd']
